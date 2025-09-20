@@ -1,0 +1,127 @@
+* {
+  margin: 0%;
+}
+body
+{
+    height: 500px;
+    width: auto;
+    background-image: url("images/dish.avif");
+    background-size: cover;
+    
+}
+
+.box {
+  height: 550px;
+  width: 400px;
+  margin-top: 50px;
+  margin-left: 480px;
+  background-color: whitesmoke;
+  border-radius: 20px;
+}
+.box1 {
+  background-color: rgb(218, 204, 19);
+  height: 60px;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  animation: changeColor 20s linear infinite;
+}
+@keyframes changeColor {
+  0% {
+    background-color: blue;
+  }
+  25% {
+    background-color: rgb(237, 94, 23);
+  }
+  50% {
+    background-color: rgb(32, 172, 51);
+  }
+  75% {
+    background-color: rgb(150, 198, 16);
+  }
+  100% {
+    background-color: rgb(139, 20, 131);
+  }
+}
+img {
+  height: 100%;
+  width: fit-content;
+}
+.box2 {
+  padding: 10px;
+  border: 1px solid rgb(190, 185, 185);
+  height: 450px;
+  width: 362px;
+  margin: 7px;
+  border-radius: 5px;
+}
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+.in {
+  width: 79.924%;
+  height: 22px;
+  margin: 0%;
+}
+.in2 {
+  width: 15%;
+  height: 22px;
+}
+.in1 {
+  height: 22px;
+  width: 100%;
+}
+.in4 {
+  height: 22px;
+  width: 100%;
+}
+.mob {
+  display: flex;
+  justify-content: space-evenly;
+}
+.set {
+  background-color: rgb(104, 37, 109);
+  color: rgb(206, 227, 13);
+  width: 100px;
+  border-radius: 15px;
+  height: 22px;
+}
+.inp {
+  background-color: rgb(199, 177, 12);
+  color: black;
+  float: right;
+  margin-right: 5px;
+  width: 100px;
+  border-radius: 15px;
+  height: 22px;
+}
+pre {
+  text-align: center;
+  font-size: 1rem;
+}
+.last {
+  display: flex;
+  justify-content: center;
+}
+.fa-google {
+  margin: 5px;
+  font-size: 25px;
+}
+.fa-facebook {
+  margin: 5px;
+  font-size: 25px;
+}
+.fa-instagram {
+  margin: 5px;
+  font-size: 25px;
+}
+.fa-linkedin {
+  margin: 5px;
+  font-size: 25px;
+}

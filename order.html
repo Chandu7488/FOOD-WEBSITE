@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+  <h1 class="title">Order Now</h1>
+
+  <div class="product-container">
+    
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="images/g-1.jpg" alt="Product Image 1" class="product-image">
+      <h2 class="product-title">Tasty Burger</h2>
+      <p class="product-description">A brief description of Product 1 goes here.</p>
+      <p class="product-price">$10.99</p>
+      <label for="quantity1">Quantity:</label>
+      <input type="number" id="quantity1" min="1" value="1">
+      <button class="add-to-cart" onclick="addToCart('Product 1', 10.99, quantity1.value)">Add to Cart</button>
+      <button class="order"><a href="order.html">Order Now</a></button>
+    </div>
+
+    <!-- Product 2 -->
+    
+    <!-- Additional Products can be added here with similar structure -->
+
+  </div>
+
+  <script src="order.js"></script>
+</body>
+</html>
